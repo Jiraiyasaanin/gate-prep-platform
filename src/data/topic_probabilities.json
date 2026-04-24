@@ -1,0 +1,56 @@
+[
+  {
+    "topic": "General Aptitude",
+    "count": 300,
+    "probability": "100",
+    "weight": "Medium"
+  },
+  {
+    "topic": "Operating System",
+    "count": 300,
+    "probability": "58",
+    "weight": "Medium"
+  },
+  {
+    "topic": "Programming and Data Structure",
+    "count": 300,
+    "probability": "58",
+    "weight": "Medium"
+  },
+  {
+    "topic": "Computer Organization and Architecture",
+    "count": 300,
+    "probability": "58",
+    "weight": "Medium"
+  },
+  {
+    "topic": "Theory of Computation",
+    "count": 300,
+    "probability": "58",
+    "weight": "High"
+  },
+  {
+    "topic": "Computer Networks",
+    "count": 300,
+    "probability": "55",
+    "weight": "Medium-High"
+  },
+  {
+    "topic": "Mathematics",
+    "count": 300,
+    "probability": "55",
+    "weight": "High"
+  },
+  {
+    "topic": "Digital Logic",
+    "count": 300,
+    "probability": "44",
+    "weight": "Medium"
+  },
+  {
+    "topic": "\"",
+    "count": 14,
+    "probability": "43",
+    "weight": "Medium"
+  }
+]
